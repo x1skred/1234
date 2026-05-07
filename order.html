@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Записаться — WaveWash</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="order-page">
+
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <span class="logo__icon">💧</span>
+                Wave<span class="logo__accent">Wash</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html#services">Услуги</a>
+                <a href="index.html#about">О нас</a>
+                <a href="index.html#reviews">Отзывы</a>
+                <a href="index.html#contacts">Контакты</a>
+            </nav>
+            <div class="burger" id="burger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="order-section">
+        <div class="container">
+            <div class="order-wrapper fade-up">
+
+                <div class="order-info">
+                    <span class="section__tag">Онлайн-запись</span>
+                    <h1>Запишитесь<br /><span class="gradient-text">за 1 минуту</span></h1>
+                    <p>Выберите услугу, дату и время — мы перезвоним для подтверждения.</p>
+                    <div class="order-info__perks">
+                        <span>🚗 Без очередей</span>
+                        <span>⏱️ Минута в минуту</span>
+                        <span>🛡️ Гарантия качества</span>
+                    </div>
+                </div>
+
+                <form class="order-form" id="order-form">
+                    <h3>Данные для записи</h3>
+
+                    <div class="order-form__group">
+                        <label>Услуга *</label>
+                        <select id="order-service" required>
+                            <option value="" disabled selected>— Выберите —</option>
+                            <optgroup label="Мойка">
+                                <option>Бесконтактная мойка</option>
+                                <option>Комплексная мойка</option>
+                            </optgroup>
+                            <optgroup label="Кузов">
+                                <option>Полировка кузова</option>
+                                <option>Защитное покрытие (керамика)</option>
+                            </optgroup>
+                            <optgroup label="Салон">
+                                <option>Химчистка салона</option>
+                                <option>Обработка кожи</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="order-form__row">
+                        <div class="order-form__group">
+                            <label>Дата *</label>
+                            <input type="date" id="order-date" required />
+                        </div>
+                        <div class="order-form__group">
+                            <label>Время *</label>
+                            <select id="order-time" required>
+                                <option value="" disabled selected>— Выберите —</option>
+                                <option>08:00</option><option>09:00</option><option>10:00</option>
+                                <option>11:00</option><option>12:00</option><option>13:00</option>
+                                <option>14:00</option><option>15:00</option><option>16:00</option>
+                                <option>17:00</option><option>18:00</option><option>19:00</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="order-form__group">
+                        <label>Марка и модель</label>
+                        <input type="text" id="order-car" placeholder="BMW X5" />
+                    </div>
+
+                    <div class="order-form__group">
+                        <label>Имя *</label>
+                        <input type="text" id="order-name" placeholder="Иван" required />
+                    </div>
+
+                    <div class="order-form__group">
+                        <label>Телефон *</label>
+                        <input type="tel" id="order-phone" placeholder="+7 (999) 123-45-67" required />
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--lg order-form__btn">Записаться</button>
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Успех -->
+    <div class="modal" id="success-modal">
+        <div class="modal__body modal__body--success">
+            <span class="modal__close" id="success-close">&times;</span>
+            <div class="success-icon">✓</div>
+            <h3>Заявка отправлена!</h3>
+            <p>Мы перезвоним в течение 10 минут</p>
+            <a href="index.html" class="btn btn--primary">На главную</a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

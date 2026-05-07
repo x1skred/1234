@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WaveWash — Автомойка с душой</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <span class="logo__icon">💧</span>
+                Wave<span class="logo__accent">Wash</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html#services">Услуги</a>
+                <a href="about.html">О нас</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <div class="header__btns" id="header-btns">
+                <!-- Заполняется через JS -->
+            </div>
+            <div class="burger" id="burger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Герой с картинкой -->
+    <section class="hero" id="hero">
+        <!-- Картинка на фоне -->
+        <div class="hero__bg-image"></div>
+        <!-- Затемнение -->
+        <div class="hero__overlay"></div>
+        <!-- Сетка -->
+        <div class="hero__grid"></div>
+        <!-- Контент -->
+        <div class="container hero__content">
+            <div class="hero__badge fade-up">🚗 Премиальная автомойка</div>
+            <h1 class="hero__title fade-up">
+                Твой автомобиль<br />
+                <span class="hero__title-gradient">достоин сиять</span>
+            </h1>
+            <p class="hero__text fade-up">
+                Современные технологии ухода за кузовом и салоном. Мойка, полировка, защита — всё в одном месте.
+            </p>
+            <div class="hero__btns fade-up">
+                <a href="order.html" class="btn btn--primary btn--lg">Записаться онлайн</a>
+                <a href="#services" class="btn btn--ghost btn--lg">Смотреть услуги ↓</a>
+            </div>
+            <div class="hero__stats fade-up">
+                <div class="hero__stat"><strong>5000+</strong><span>клиентов</span></div>
+                <div class="hero__stat"><strong>4.9</strong><span>рейтинг</span></div>
+                <div class="hero__stat"><strong>24/7</strong><span>поддержка</span></div>
+            </div>
+        </div>
+        <div class="hero__waves">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="var(--bg)" d="M0,60 C360,120 720,0 1440,60 L1440,120 L0,120 Z"/></svg>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section__header fade-up">
+                <span class="section__tag">Что мы делаем</span>
+                <h2 class="section__title">Наши <span class="gradient-text">услуги</span></h2>
+                <p class="section__desc">Всё для идеальной чистоты вашего автомобиля</p>
+            </div>
+            <div class="services__grid">
+                <div class="card fade-up">
+                    <div class="card__icon-wrap">
+                        <span class="card__icon">🚗</span>
+                    </div>
+                    <h3>Бесконтактная мойка</h3>
+                    <p>Двухфазная мойка с премиальной пеной, воском и сушкой.</p>
+                    <div class="card__price">от 990 ₽</div>
+                    <a href="order.html?service=Бесконтактная+мойка" class="btn btn--primary btn--card">Записаться</a>
+                </div>
+                <div class="card fade-up">
+                    <div class="card__icon-wrap">
+                        <span class="card__icon">✨</span>
+                    </div>
+                    <h3>Полировка кузова</h3>
+                    <p>Удаление царапин, голограмм. Глубина цвета как с конвейера.</p>
+                    <div class="card__price">от 3 990 ₽</div>
+                    <a href="order.html?service=Полировка+кузова" class="btn btn--primary btn--card">Записаться</a>
+                </div>
+                <div class="card fade-up">
+                    <div class="card__icon-wrap">
+                        <span class="card__icon">💺</span>
+                    </div>
+                    <h3>Химчистка салона</h3>
+                    <p>Пар, химия, глубокая чистка каждого шва и стыка.</p>
+                    <div class="card__price">от 2 990 ₽</div>
+                    <a href="order.html?service=Химчистка+салона" class="btn btn--primary btn--card">Записаться</a>
+                </div>
+                <div class="card fade-up">
+                    <div class="card__icon-wrap">
+                        <span class="card__icon">🛡️</span>
+                    </div>
+                    <h3>Защитное покрытие</h3>
+                    <p>Керамика, жидкое стекло. Защита кузова на месяцы.</p>
+                    <div class="card__price">от 5 990 ₽</div>
+                    <a href="order.html?service=Защитное+покрытие" class="btn btn--primary btn--card">Записаться</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Процесс -->
+    <section class="process section" id="about">
+        <div class="container">
+            <div class="process__grid">
+                <div class="process__info fade-up">
+                    <span class="section__tag">Как мы работаем</span>
+                    <h2 class="section__title">5 шагов до <span class="gradient-text">блеска</span></h2>
+                    <p>Мы выстроили процесс так, чтобы вы получили максимум за минимум времени.</p>
+                    <div class="process__list">
+                        <div class="process__item">
+                            <span class="process__num">01</span>
+                            <div><strong>Осмотр</strong><p>Оцениваем состояние и подбираем программу</p></div>
+                        </div>
+                        <div class="process__item">
+                            <span class="process__num">02</span>
+                            <div><strong>Предмойка</strong><p>Активная пена и бесконтактная очистка</p></div>
+                        </div>
+                        <div class="process__item">
+                            <span class="process__num">03</span>
+                            <div><strong>Основная чистка</strong><p>Двухфазная мойка, сушка, уборка салона</p></div>
+                        </div>
+                        <div class="process__item">
+                            <span class="process__num">04</span>
+                            <div><strong>Защита</strong><p>Воск, керамика, антидождь — на выбор</p></div>
+                        </div>
+                        <div class="process__item">
+                            <span class="process__num">05</span>
+                            <div><strong>Контроль</strong><p>Осмотр под спецсветом, передача вам</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="process__image fade-up">
+                    <div class="process__image-wrap">
+                        <span class="process__car">🚙</span>
+                        <div class="process__shine"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section__header fade-up">
+                <span class="section__tag">Отзывы</span>
+                <h2 class="section__title">Что говорят <span class="gradient-text">клиенты</span></h2>
+            </div>
+            <div class="reviews__grid">
+                <div class="review fade-up">
+                    <div class="review__stars">★★★★★</div>
+                    <p>«Лучшая мойка в городе! После полировки машина как новая.»</p>
+                    <div class="review__author">
+                        <div class="review__avatar">Р</div>
+                        <div><strong>Руслан</strong><span>BMW M5 E60</span></div>
+                    </div>
+                </div>
+                <div class="review fade-up">
+                    <div class="review__stars">★★★★★</div>
+                    <p>«Химчистка салона — огонь. Убрали запах собаки полностью.»</p>
+                    <div class="review__author">
+                        <div class="review__avatar">О</div>
+                        <div><strong>Олег</strong><span>SKODA RAPID</span></div>
+                    </div>
+                </div>
+                <div class="review fade-up">
+                    <div class="review__stars">★★★★★</div>
+                    <p>«Приезжаю третий год. Всегда чисто, быстро, без косяков.»</p>
+                    <div class="review__author">
+                        <div class="review__avatar">Д</div>
+                        <div><strong>Максим</strong><span>LADA GRANTA</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta section">
+        <div class="container">
+            <div class="cta__block fade-up">
+                <h2>Готовы доверить авто профессионалам?</h2>
+                <p>Оставьте заявку, и мы подберём удобное время. Первая мойка со скидкой 10%.</p>
+                <a href="order.html" class="btn btn--primary btn--lg">Записаться сейчас</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <footer class="footer section" id="contacts">
+        <div class="container">
+            <div class="footer__grid fade-up">
+                <div class="footer__col">
+                    <h3>💧 WaveWash</h3>
+                    <p>Премиальная автомойка с заботой о вашем автомобиле.</p>
+                </div>
+                <div class="footer__col">
+                    <h4>Контакты</h4>
+                    <p>📍 Москва, ул. Мойщиков, 1</p>
+                    <p>📞 8 (800) 300-22-33</p>
+                    <p>✉️ wave@wash.ru</p>
+                </div>
+                <div class="footer__col">
+                    <h4>Услуги</h4>
+                    <p>Мойка</p>
+                    <p>Полировка</p>
+                    <p>Химчистка</p>
+                    <p>Защита</p>
+                </div>
+                <div class="footer__col">
+                    <h4>График</h4>
+                    <p>Пн–Вс</p>
+                    <p>08:00 – 20:00</p>
+                </div>
+            </div>
+            <div class="footer__bottom fade-up">
+                <p>© 2026 WaveWash. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
